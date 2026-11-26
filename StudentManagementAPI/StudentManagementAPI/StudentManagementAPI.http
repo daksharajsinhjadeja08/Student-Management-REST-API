@@ -1,0 +1,35 @@
+
+@StudentManagementAPI_HostAddress = https://localhost:7179
+
+### Get All Students
+GET {{StudentManagementAPI_HostAddress}}/api/Students
+Accept: application/json
+
+### Add Student
+POST {{StudentManagementAPI_HostAddress}}/api/Students
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Rahul Patel",
+  "age": 21,
+  "email": "rahul@gmail.com",
+  "course": "BCA"
+}
+
+
+### Update Student
+PUT {{StudentManagementAPI_HostAddress}}/api/Students/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Rahul Patel",
+  "age": 22,
+  "email": "rahul@gmail.com",
+  "course": "MCA"
+}
+
+
+### Delete Student
+DELETE {{StudentManagementAPI_HostAddress}}/api/Students/1
